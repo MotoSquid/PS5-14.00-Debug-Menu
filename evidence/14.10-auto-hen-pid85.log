@@ -1,0 +1,55 @@
+2026-12-20 PS5 14.10 auto-HEN flow — second session (pid=85, hit=17, leak=c2:p6)
+host log excerpt:
+[LOG] beacon P1410$ leak=c2:p6:0xffffff8011a50000:z2046|slide=0x457a0000|ready=1|hit=17|rootOk=1|pid=85|dmap=0xffffab1c00000000|alias=0xffffab1c07434064|pageOk=1|aliasOk=1|verifyOk=0|rootFinal=1|cleanup=8237|rangeEnd=8236|testOk=1|copyOk=1|gpuDirect=1|jitBits=1|jxOk=1|jxEax=0x0|elfOk=1|elfLoads=3|elfRela=140|elfSym=24|elfUnres=0|chunksOk=8|imageOk=1|stubOk=1|entryOut=0|entryOk=1|kpM=8239|kpV=8240|kpP=8237,8238|kpipe=0xffffab1c77690240|kdata=0xffffffffc6690000|phase=cleanup|err=22
+[LOG] beacon POC_DONE round=279|rounds=280
+[LOG] beacon VERDICT 85
+watcher console (restarted on open TCP 9021; pushes daemon/util):
+[13:43:53] auto_hen_1410 starting (pid=15524, log=/Users/marioneuhauser/Downloads/PS5-14.00-Debug-Menu-main/logs/auto-hen-20261220-134353.log)
+[13:43:53] verified daemon_1400.elf (23759560 bytes, sha256 fba300dc6120e0e1)
+[13:43:53] verified util_1400.elf (16087864 bytes, sha256 7c74461ffccef003)
+[13:43:53] found already-open TCP 9021 on 192.168.0.31 at startup
+[13:43:53] EXPLOIT OK on 192.168.0.31: TCP 9021 open — starting AniketosHEN auto-push
+[13:43:53] sending daemon_1400.elf (23759560 bytes, sha256 fba300dc6120e0e1) to 192.168.0.31:9021
+[13:43:53] SENT daemon 23759560 bytes in 0.20 s; keeping TCP 9021 socket open for logs
+[13:43:53] daemon| [SceLncUtil] W:\Build\J03997734\vsh\common_lib\lnc_util\src\lnc_util_ipc_client.cpp(382) getAppStatus: LNC_ISOK::0x80940004
+[13:43:54] daemon| [278.687] [AniketosHEN] error: [Daemon] Config file not found. Creating default schema...
+[13:43:54] daemon| [278.703] [AniketosHEN] info: [Daemon] Reading Settings from /data/AniketosHEN/config.ini
+[13:43:54] daemon| [278.704] [AniketosHEN] info: [JB] app jailbreak listener enabled
+[13:43:54] daemon| [278.707] [AniketosHEN] info: =========== starting AniketosHEN (0x1410) ... ===========
+[13:43:54] daemon| [278.720] [AniketosHEN] info: [sprx-manager] created empty catalog /data/AniketosHEN/sprx/catalog.ini
+[13:43:54] daemon| [278.731] [AniketosHEN] info: [sprx-manager] startup catalog=1 entries=0 loaded=0 failed=0 skipped=0
+[13:43:54] daemon| [278.732] [AniketosHEN] info: [JB] runtime started (PID + sandbox vnode monitoring)
+[13:43:54] daemon| [278.736] [AniketosHEN] info: [JB] runtime active: PID/vnode monitoring, jailbreak=on
+[13:43:54] daemon| [278.742] [AniketosHEN] info: control_tcp: listening on 0.0.0.0:9048 (PC shutdown)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: [plugin-bridge] listening on /system_tmp/onionhen/ipc/shellui_plugin_bridge
+[13:43:54] daemon| [278.742] [AniketosHEN] info: runtime supervisor started (:9021 recovery -> :9020 -> util)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: [plugin-ipc] listening on /system_tmp/onionhen/ipc/plugin_service
+[13:43:54] daemon| [278.742] [AniketosHEN] info: fan maintenance started (rewrite every 2 s)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: fps sampler started (skip-hook, 33333 us)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: vsync fps sampler started (scanout, 33333 us)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: system language poll started (every 5 s)
+[13:43:54] daemon| [278.742] [AniketosHEN] info: rest: power state -> WORKING
+[13:43:54] daemon| [278.743] [AniketosHEN] info: [plugins] startup: discovered=0 running=0 started=0 failed=0
+[13:43:54] daemon| [278.743] [AniketosHEN] info: [lifecycle] SceSysCore listener active pid=53
+[13:43:54] daemon| [278.787] [AniketosHEN] info: [plugins] watching /data/AniketosHEN/plugins
+[13:43:54] port 9048 is OPEN on 192.168.0.31
+[13:43:55] daemon| [279.757] [AniketosHEN] info: runtime supervisor: launching embedded private elfldr via :9021
+[13:43:55] daemon| [280.261] [AniketosHEN] info: runtime supervisor: private elfldr ready pid=88
+[13:43:59] daemon| [283.779] [AniketosHEN] error: Failed to connect to /system_tmp/onionhen/ipc/util_service: No such file or directory
+[13:43:59] daemon| [283.780] [AniketosHEN] error: Failed to open connection to daemon
+[13:43:59] daemon| [283.784] [AniketosHEN] error: Failed to push system language 4
+[13:44:00] daemon| [284.793] [AniketosHEN] info: Activating toolbox...
+[13:44:00] daemon| [284.804] [AniketosHEN] info: Injecting toolbox into SceShellUI pid=59
+[13:44:00] daemon| [285.284] [AniketosHEN] info: [plugin-bridge] ShellUI connected
+[13:44:01] daemon| [285.693] [AniketosHEN] info: Toolbox online for SceShellUI pid=59 (ready protocol)
+[13:44:01] daemon| [285.703] [AniketosHEN] info: StartUp thread created!! - welcome to AniketosHEN
+[13:44:03] sending util_1400.elf (16087864 bytes, sha256 7c74461ffccef003) to 192.168.0.31:9021
+[13:44:03] SENT util 16087864 bytes in 0.14 s; keeping TCP 9021 socket open for logs
+[13:44:03] util| [SceLncUtil] W:\Build\J03997734\vsh\common_lib\lnc_util\src\lnc_util_ipc_client.cpp(382) getAppStatus: LNC_ISOK::0x80940004
+[13:44:03] util| [288.307] [AniketosHEN utils] info: util daemon entered
+[13:44:03] util| [288.316] [AniketosHEN utils] info: =========== starting AniketosHEN Utilities... ===========
+[13:44:03] util| [288.318] [AniketosHEN utils] info: Loaded settings from /data/AniketosHEN/config.ini
+[13:44:03] util| [288.322] [AniketosHEN utils] info: Initializing cheat engine...
+[13:44:03] daemon| [288.377] [AniketosHEN] info: runtime supervisor: util recovered through private :9020
+[13:44:04] util| [288.704] [AniketosHEN utils] info: [remote] ShellUI attached
+[13:44:04] HEN READY on 192.168.0.31 — TCP 9021=open, TCP 9048=open (daemon Toolbox online=yes, util ShellUI attached=yes)
